@@ -71,7 +71,7 @@ Hi, I am Jaeseung Lee(이재승).
 
    **[SAIHST](https://www.saihst.kr/)**
 
-   Integrated MS/PhD Student, Digital Health, SAIHST, Sungkyunkwan University
+   Integrated MS/PhD Candidate in Digital Health
 
 ## Skills
 
