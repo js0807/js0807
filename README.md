@@ -7,7 +7,6 @@ bridging production-grade engineering with rigorous genomic research.
 
 📝 Blog: [js0807.tistory.com](https://js0807.tistory.com)
 
----
 
 ## Research Interests
 
@@ -15,7 +14,6 @@ bridging production-grade engineering with rigorous genomic research.
 - **Statistical Genomics** — Causal inference via gSEM, SMR, and PRS-CS for complex trait dissection
 - **Scalable Genomic Pipelines** — Secure, reproducible workflows for large-scale biological data
 
----
 
 ## Skills
 
@@ -37,7 +35,6 @@ bridging production-grade engineering with rigorous genomic research.
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white)
 
----
 
 ## Background
 
@@ -52,7 +49,6 @@ bridging production-grade engineering with rigorous genomic research.
 | 2021.03 ~ 2022.09 | Republic of Korea Army | 11th Div CERT |
 | 2020.06 ~ 2021.03 | KITRI BoB 9th | Vulnerability Assessment |
 
----
 
 ## Education
 
