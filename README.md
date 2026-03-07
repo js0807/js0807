@@ -41,7 +41,8 @@ bridging production-grade engineering with rigorous genomic research.
 | Period | Organization | Role |
 |--------|-------------|------|
 | 2026.03 ~ | SAIHST, SKKU | Integrated MS/PhD Candidate (Digital Health) |
-| 2026.05 ~ | Genomics & Digital Health Lab (WonLab) | Graduate Researcher |
+| 2026.03 ~ | Genomics & Digital Health Lab (WonLab) | Graduate Researcher |
+| 2025.05 ~ 2026.02 | Genomics & Digital Health Lab (WonLab) | Undergraduate Researcher |
 | 2024.02 ~ 2026.02 | Harang Social Cooperative | General Director of Technology |
 | 2024.02 ~ 2025.02 | ENKI WhiteHat | Frontend Developer / PM |
 | 2023.09 ~ 2024.08 | GDSC Hanyang 3rd | ML/DL Track |
