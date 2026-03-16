@@ -53,11 +53,11 @@ bridging production-grade engineering with rigorous genomic research.
 
 ## Education
 
-**Sungkyunkwan University — SAIHST** `2026.03 ~`
+- **Sungkyunkwan University — SAIHST** `2026.03 ~`
 Integrated MS/PhD in Digital Health
 
-**Hanyang University** `2019.03 ~ 2026.02`
+- **Hanyang University** `2019.03 ~ 2026.02`
 B.S. in Bioengineering & Bio-SW Convergence
 
-**Korea Digital Media High School (Dimigo)** `2016.03 ~ 2019.02`
+- **Korea Digital Media High School (Dimigo)** `2016.03 ~ 2019.02`
 Hacking Defense Department
