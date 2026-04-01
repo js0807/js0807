@@ -1,6 +1,6 @@
 # Jaeseung Lee (이재승)
 
-**Bioinformatics ML Engineer · MS/PhD Candidate @ SAIHST, Sungkyunkwan University**
+**Bioinformatics ML Engineer · Integrated MS/PhD Candidate @ SAIHST, Sungkyunkwan University**
 
 I build machine learning systems at the intersection of multi-omics and computational biology —
 bridging production-grade engineering with rigorous genomic research.
