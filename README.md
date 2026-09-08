@@ -1,6 +1,6 @@
 # Jaeseung Lee (이재승)
 
-**Bioinformatics ML Engineer · Integrated MS/PhD Candidate @ SAIHST, Sungkyunkwan University**
+**Bioinformatics ML Engineer · MS Candidate @ SAIHST, Sungkyunkwan University**
 
 I build machine learning systems at the intersection of multi-omics and computational biology —
 bridging production-grade engineering with rigorous genomic research.
@@ -40,7 +40,7 @@ bridging production-grade engineering with rigorous genomic research.
 
 | Period | Organization | Role |
 |--------|-------------|------|
-| 2026.03 ~ | SAIHST, SKKU | Integrated MS/PhD Candidate (Digital Health) |
+| 2026.03 ~ | SAIHST, SKKU | MS Candidate (Digital Health) |
 | 2026.03 ~ | Genomics & Digital Health Lab (WonLab) | Graduate Researcher |
 | 2025.05 ~ 2026.02 | Genomics & Digital Health Lab (WonLab) | Undergraduate Researcher |
 | 2024.02 ~ 2026.02 | Harang Social Cooperative | General Director of Technology |
@@ -54,7 +54,7 @@ bridging production-grade engineering with rigorous genomic research.
 ## Education
 
 - **Sungkyunkwan University — SAIHST** `2026.03 ~`
-Integrated MS/PhD in Digital Health
+Master's Degree, Digital Health
 
 - **Hanyang University** `2019.03 ~ 2026.02`
 B.S. in Bioengineering & Bio-SW Convergence
