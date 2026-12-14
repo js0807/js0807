@@ -54,7 +54,7 @@ bridging production-grade engineering with rigorous genomic research.
 ## Education
 
 - **Sungkyunkwan University — SAIHST** `2026.03 ~`
-Master's Degree, Digital Health
+M.S. in Digital Health
 
 - **Hanyang University** `2019.03 ~ 2026.02`
 B.S. in Bioengineering & Bio-SW Convergence
